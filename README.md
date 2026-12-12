@@ -14,3 +14,9 @@ knowledge-graph-recsys/
 ├── requirements.txt
 └── README.md
 ```
+
+cd knowledge_graph
+venv\Scripts\activate
+pip install -r requirements.txt
+python -m pip install pre-commit
+pre-commit sample-config > .pre-commit-config.yaml
