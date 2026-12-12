@@ -1,5 +1,5 @@
 # knowledge_graph
-
+```
 knowledge-graph-recsys/
 ├── data/
 │   ├── raw/            # сырые выгрузки с API (в .gitignore, кроме небольшого сэмпла)
@@ -13,3 +13,4 @@ knowledge-graph-recsys/
 ├── notebooks/          # EDA и прототипирование экспериментов
 ├── requirements.txt
 └── README.md
+```
